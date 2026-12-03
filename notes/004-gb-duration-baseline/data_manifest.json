@@ -25,19 +25,19 @@
         }
     },
     "recurrent_telemetry": {
-        "gb_system_prices_202510_202610.csv": {
-            "sha256": "41e66c399fbb631f7282923ab82ffdf082a8cff95495ceb617091020a2d1d82e",
-            "size_bytes": 3989775,
+        "gb_system_prices_202511_202611.csv": {
+            "sha256": "2589c6a62d37297aa1d1abcf0c0f1bc543e96dd60e2fdf1048cdcb10b4b219d9",
+            "size_bytes": 3966787,
             "source_url": "https://data.elexon.co.uk/bmrs/api/v1/balancing/settlement/system-prices/{settlementDate} (Open Elexon Insights API)",
             "acquisition_mode": "live_open_api_query",
-            "acquired_at_utc": "2026-11-02T11:52:53.487220+00:00"
+            "acquired_at_utc": "2026-12-03T03:21:18.074205+00:00"
         },
         "gb_system_prices.feather": {
-            "sha256": "8a16047b1421aa9597710f0b79cc9d1f4f7d851ec7245abf9f66099765f1faea",
-            "size_bytes": 1601778,
+            "sha256": "e44d24e568ae239bbff9f615ec69f5a428dec99437fa150470870525181cabb9",
+            "size_bytes": 1589730,
             "source_url": "Elexon Ingestion Pipeline",
             "acquisition_mode": "feather_serialization",
-            "acquired_at_utc": "2026-11-02T11:52:53.507654+00:00"
+            "acquired_at_utc": "2026-12-03T03:21:18.095532+00:00"
         }
     }
 }
