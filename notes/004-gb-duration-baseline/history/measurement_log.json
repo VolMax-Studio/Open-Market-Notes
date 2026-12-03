@@ -58,5 +58,15 @@
     "reproduce_sha256": "f3642ff2829e5a3eadf97832aba6042a47176f66d2f85efe30b3a323cbf6b0ae",
     "pipeline_commit_sha": "ae060d8bd3aa81900f4abe76f7637fa5276ac59f",
     "executed_at": "2026-11-02T11:52:54Z"
+  },
+  {
+    "version": "v1.7.0",
+    "measurement_window": "2025-11-01 to 2026-11-30",
+    "results_sha256": "e4f9348dc0cda56c2d471d37b6c4924985d4bf28a572cda51c280085960ea1ed",
+    "input_manifest_sha256": "effbe4bf801e8a30e53535c122d331b3240484fefa47ce167f5270bd382c6ad2",
+    "params_sha256": "6efc418bc25829ad276dada62e2919b918e99438a1a64953326fc2e77a9d16d5",
+    "reproduce_sha256": "f3642ff2829e5a3eadf97832aba6042a47176f66d2f85efe30b3a323cbf6b0ae",
+    "pipeline_commit_sha": "0dce672b4858f821150b8a1fd2d5908dc6ad9d7c",
+    "executed_at": "2026-12-03T03:21:19Z"
   }
 ]
